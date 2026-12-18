@@ -1,4 +1,16 @@
-/*
-  Переменные для вашего проекта
-  и их переопределение под различные устройства
-*/
+:root {
+  --background: #000028;
+  --cover: url(../images/cover-image-dark.png);
+  --accent: #ff0070;
+  --text: #f1b2ce;
+  --title: #db00ff;
+  --title-shadow: #ff0070;
+  --heading: #ff0070;
+  --ink: #000028;
+  --hover: #ff007066;
+  --rec: flex;
+  color-scheme: dark;
+  --pad: 10px;
+  --gap: 10px;
+  --size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+}
